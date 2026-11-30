@@ -45,7 +45,7 @@
             who teaches writing classes, was involved in a car accident a day before school started on August 23,
             2023. She held the entire semester online, with the option of meeting in person (a <i>hyflex</i> class).
           </p>
-          <a :href="PDF">My case study about Dorothea Puente</a>
+          <a :href="PDF" style="color:cornflowerblue">My case study about Dorothea Puente</a>
     </main>
     <FooterMenu />
   </div>
