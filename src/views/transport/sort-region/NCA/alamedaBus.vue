@@ -129,6 +129,8 @@
                 <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
                   <li>Entered service on August 25, 2026; will replace the remaining 2190 series buses</li>
                 </ul>
+                <li>10 2026 Gillig Low Floor Plus EV 35' buses in the 5300 series</li>
+                <ul><li>Not delivered yet, but these buses were built</li></ul>
               </ul>
             </td>
           </tr>
@@ -207,7 +209,7 @@
         retired in late 2023.</p>
 
       <h1 id="redList">Buses to Look Out for</h1>
-      <b>This section was updated on Thursday, October 29, 2026.</b> Active and inactive buses were retrieved from <a
+      <b>This section was updated on Monday, November 23, 2026.</b> Active and inactive buses were retrieved from <a
         href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
       <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
@@ -247,8 +249,8 @@
           <summary class="highlighted-vl">Vulnerable</summary>
           Western half:
           <span class="Splatoon2">ACT 1300 series (2012-13) (8/65): 1354-1356, 1360-1361, 1363-1365,</span>
-          <s>1301, 1309, 1325, 1336, 1348</s><br>
-          <span class="Splatoon2">ACT 5100 series (2008-09) (9/39): 5118, 5120-5123, 5130-5132, 5134,</span> <s>5133</s><br>
+          <s>1309, 1325, 1336, 1348</s><br>
+          <span class="Splatoon2">ACT 5100 series (2008-09) (8/39): 5118, 5120-5123, 5130-5132,</span> <s>5133-5134</s><br>
         </details>
       </div>
 
@@ -256,7 +258,7 @@
         <details>
           <summary class="highlighted-nt">Near threatened</summary>
           Eastern half:
-          <span class="Splatoon2">CCCTA 1300 series (2013) (9/10): 1300-1306, 1308-1309,</span> <s>1307</s><br>
+          <span class="Splatoon2">CCCTA 1300 series (2013) (10/10)</span> <s></s><br>
         </details>
       </div>
 
@@ -272,7 +274,7 @@
           Western half:
           UCT OBI VII NG CNG buses (2008, 2010) (2/8): 656, 661<s></s><br>
           UCT 2012 buses (6/6)<s></s><br>
-          <span class="Splatoon2">WestCAT 160 series (2013-14) (5/9): 161, 165-167, 169</span> <br>
+          <span class="Splatoon2">WestCAT 160 series (2013-14) (3/9): 161, 165, 167,</span> <s>166, 169</s> <br>
           <span class="Splatoon2">WestCAT 400 series (2014) (3/8): 402, 405, 408</span> <br>
           <span class="Splatoon2">WestCAT 2008 MCI buses (1/2): 201</span> <br>
           <span class="Splatoon2">WestCAT 2011 MCI buses (1/3): 204</span> <br>
@@ -283,8 +285,8 @@
         <details>
           <summary>Electric buses</summary>
           Western half:
-          <span class="Splatoon2">ACT 2019 electric buses (1/5): 8004</span> <s></s><br>
-          <span class="Splatoon2">ACT 2500 series (2025) (2/9): 2506, 2509</span><br>
+          <span class="Splatoon2">ACT 2019 electric buses (2/5): 8003-8004</span> <s></s><br>
+          <span class="Splatoon2">ACT 2500 series (2025) (3/9): 2503, 2508-2509</span><br>
           Eastern half:
           <span class="Splatoon2">CCCTA 1600 series (2016) (1/4): 1602,</span> <s>1601</s><br>
           <span class="Splatoon2">CCCTA 1800 series (2018) (0/4)</span> <s></s><br>

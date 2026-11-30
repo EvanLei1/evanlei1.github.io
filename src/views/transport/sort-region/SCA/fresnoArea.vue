@@ -93,55 +93,48 @@
 
       <h2 class="text-3xl font-bold text-white pt-4" id="KART">Kings Area Regional Transit</h2>
       <p class="text-gray-300 leading-relaxed">12 buses made between 2012 and 2013 utilize New Flyer C35LFR or XN35.
-        Later buses use ElDorado
-        Axess BRT CNG
-        35' and Gillig Low Floor CNG 35' buses. The 2010 units were decommissioned in September 2025.
+        Later buses use ElDorado Axess BRT CNG 35' and Gillig Low Floor CNG 35' buses. The 2010 units were
+        decommissioned in September 2025.
       </p>
       <h2 class="text-3xl font-bold text-white pt-4" id="FCRTA">Fresno County Rural Transit Agency</h2>
       <p class="text-gray-300 leading-relaxed">It is currently unknown which buses they operate, but I found some
-        ElDorado Axess BRT CNG and
-        Proterra buses
-        on the road.
+        ElDorado Axess BRT CNG and Proterra buses on the road.
       </p>
       <h2 class="text-3xl font-bold text-white pt-4" id="Visalia">Visalia Transit</h2>
       <p class="text-gray-300 leading-relaxed">Some Orion VII NG CNG buses were in service, while other units came from
-        Gillig BRT Plus CNG and
-        Proterra
-        Catalyst BE40 buses. Two New Flyer XE35 buses made in 2023 were delivered. The Sequoia Shuttle
-        utilize Gillig
-        BRT HEV 29' or 35'.
+        Gillig BRT Plus CNG and Proterra Catalyst BE40 buses. Two New Flyer XE35 buses made in 2023 were delivered. The
+        Sequoia Shuttle utilize Gillig BRT HEV 29' or 35'.
       </p>
       <h2 class="text-3xl font-bold text-white pt-4" id="Porterville">Porterville Transit</h2>
       <p class="text-gray-300 leading-relaxed">All buses were made by ElDorado E-Z Rider II MAX or BRT 32' CNG.
       </p>
       <h2 class="text-3xl font-bold text-white pt-4" id="TCAT">Tulare County Area Transit</h2>
       <p class="text-gray-300 leading-relaxed">Since there were some Ford E-450s and rare NABI Ultra LF 35' buses, there
-        were some Gillig Low
-        Floor CNG 35'
-        buses in this area.
+        were some Gillig Low Floor CNG 35' buses in this area.
       </p>
 
       <h1 class="text-4xl font-extrabold tracking-tight text-white border-b border-gray-800 pb-4" id="redlist">Buses to
         Look Out for</h1>
-      <b>This section was updated on Thursday, October 29, 2026.</b> Active and inactive buses were retrieved from <a
+      <b>This section was updated on Monday, November 23, 2026.</b> Active and inactive buses were retrieved from <a
         href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
       <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
       <p class="text-gray-300 leading-relaxed">Buses made between 2005 and 2006 (0500 and 0600 series) will be retired
-        and were replaced into
-        2400 and 1300
-        series buses, respectively.<br>
-        The last remaining C40LF retired on June 19. 2025. The last remaining 2006 C40LFR retired on
-        March 6, 2026.
+        and were replaced into 2400 and 1300 series buses, respectively.<br> The last remaining C40LF retired on June
+        19. 2025. The last remaining 2006 C40LFR retired on March 6, 2026.
       </p>
+      <b><u>Note:</u></b> Visalia Transit buses were not updated as of November 2, 2026.<br>
+
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-ex">Extinct</summary>
-          Kings County:
-          <span class="Splatoon2">2012 buses (1/2): 3531</span> <s></s><br>
+          Fresno County:
+          <span class="Splatoon2">FAX 2200 series (0/7)</span><br>
         </details>
         <details>
           <summary class="highlighted-cr">Critically endangered</summary>
+          Kings County:
+          <span class="Splatoon2">2012 buses (1/2): 3531</span> <s></s><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -153,14 +146,15 @@
           <span class="Splatoon2">2013 buses (3/3)</span> <s></s><br>
           Tulare County:
           <span class="Splatoon2">Visalia 1300 series (2013) (2/4): 1301, 1303,</span> <s>1302</s><br>
-          <span class="Splatoon2">Visalia Orion VII NG CNG buses (2008-09) (6/17): 6271, 6285-6289,</span> <s>6268-6270, 6273-6274</s><br>
+          <span class="Splatoon2">Visalia Orion VII NG CNG buses (2008-09) (6/17): 6271, 6285-6289,</span> <s>6268-6270,
+            6273-6274</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-vl">Vulnerable</summary>
           Fresno County:
-          <span class="Splatoon2">FAX 1100 series (2011-12) (8/9): 1101, 1103-1109,</span> <s>1102</s><br>
+          <span class="Splatoon2">FAX 1100 series (2011-12) (8/9): 1101, 1103-1109</span> <s></s><br>
           <span class="Splatoon2">FAX 1200 series (2012) (2/3): 1202-1203,</span> <s>1201</s><br>
         </details>
       </div>
@@ -183,8 +177,7 @@
         <details>
           <summary>Electric buses</summary>
           Fresno County:
-          <span class="Splatoon2">FAX 2200 series (0/7)</span><br>
-          <span class="Splatoon2">FAX 2024 hydrogen buses (2/2)</span><br>
+          <span class="Splatoon2">FAX 2024 hydrogen buses (1/2): 2402</span><br>
           <span class="Splatoon2">FAX 2026 hydrogen buses (1/4): 2604</span><br>
           Tulare County:
           <span class="Splatoon2">Visalia 2300 series (1/2): 2301,</span> <s>2302</s><br>

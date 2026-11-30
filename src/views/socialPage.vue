@@ -56,14 +56,14 @@ import profilePic from "@/assets/images/profile-pic.jpg"
               href='https://github.com/MichaelBarney/LinkFree/tree/master/Templates/3D%20Theme'> here</a>.</p>
           <p class="text-gray-300 leading-relaxed">You could contact me on social media below:</p>
           <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
-            <li><a href='https://twitch.tv/evanlei1' target='_blank'>Twitch</a></li>
-            <li><a href='https://youtube.com/@EvanLei1' target='_blank'>YouTube channel</a></li>
-            <li><a href='https://twitter.com/EvanLei1' target='_blank'>X</a></li>
-            <li><a href='https://discord.gg/N55vRS7MEe' target='_blank'>My Discord server</a></li>
-            <li><a href='https://linkedin.com/in/evanlei1' target='_blank'>LinkedIn</a></li>
-            <li><a href='https://evanlei1.github.io' target='_blank'>GitHub profile</a></li>
-            <li><a href='https://instagram.com/evanlei1' target='_blank'>Instagram</a></li>
-            <li><a href='https://www.reddit.com/user/Evan05122005/' target='_blank'>Reddit</a></li>
+            <li><a href='https://twitch.tv/evanlei1' target='_blank' style="color:cornflowerblue">Twitch</a></li>
+            <li><a href='https://youtube.com/@EvanLei1' target='_blank' style="color:cornflowerblue">YouTube channel</a></li>
+            <li><a href='https://twitter.com/EvanLei1' target='_blank' style="color:cornflowerblue">X</a></li>
+            <li><a href='https://discord.gg/N55vRS7MEe' target='_blank' style="color:cornflowerblue">My Discord server</a></li>
+            <li><a href='https://linkedin.com/in/evanlei1' target='_blank' style="color:cornflowerblue">LinkedIn</a></li>
+            <li><a href='https://evanlei1.github.io' target='_blank' style="color:cornflowerblue">GitHub profile</a></li>
+            <li><a href='https://instagram.com/evanlei1' target='_blank' style="color:cornflowerblue">Instagram</a></li>
+            <li><a href='https://www.reddit.com/user/Evan05122005/' target='_blank' style="color:cornflowerblue">Reddit</a></li>
           </ul>
 
           <h2 class="text-3xl font-bold text-white pt-4">Support Evan Lei on Ko-Fi</h2>
