@@ -15,13 +15,13 @@
       <h2 class="text-3xl font-bold text-white pt-2" id="western-us">Western US</h2>
       <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
         <li>
-          <RouterLink to="/transport/sort-region/misc/nevadaPage">Nevada</RouterLink>
+          <RouterLink to="/transport/sort-region/bus-NV">Nevada</RouterLink>
         </li>
         <li>
           <RouterLink to="/transport/sort-region/misc/washingtonState">Washington</RouterLink>
         </li>
         <li>
-          <RouterLink to="/transport/sort-region/misc/hawaiiIsland">Hawaii</RouterLink>
+          <RouterLink to="/transport/sort-region/bus-HI">Hawaii</RouterLink>
         </li>
         <li>
           <RouterLink to="/transport/sort-region/misc/arizonaPage">Arizona</RouterLink>

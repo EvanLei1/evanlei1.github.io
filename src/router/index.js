@@ -138,6 +138,16 @@ const router = createRouter({
       name: 'train-CA',
       component: () => import('../views/transport/sort-region/train-CA.vue'),
     },
+    {
+      path: '/transport/sort-region/bus-NV',
+      name: 'bus-NV',
+      component: () => import('../views/transport/sort-region/bus-NV.vue')
+    },
+    {
+      path: '/transport/sort-region/bus-HI',
+      name: 'bus-HI',
+      component: () => import('../views/transport/sort-region/bus-HI.vue')
+    }
   ],
 })
 
