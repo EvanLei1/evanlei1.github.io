@@ -41,6 +41,10 @@
                   <li>TwinVision Chroma I front sign</li>
                   <li>First 48 buses were refurbished in 2025</li>
                 </ul>
+                <li>30 2017 New Flyer XDE40 buses in the 8750 series</li>
+                <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+                  <li>Uses BAE Systems transmission</li>
+                </ul>
                 <li>30 2021-22 ENC E-Z Rider II BRT HEV 32' buses in the 8530 series</li>
               </ul>
             </td>
@@ -57,18 +61,11 @@
               </ul>
             </td>
           </tr>
-          <tr>
+          <!-- <tr>
             <td colspan="2" align="center">
               MIXED DIVISION
-              <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
-                <li>30 2017 New Flyer XDE40 buses in the 8750 series</li>
-                <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
-                  <li>The first 21 buses were assigned to Woods, the rest to Kirkland</li>
-                  <li>Uses BAE Systems transmission</li>
-                </ul>
-              </ul>
             </td>
-          </tr>
+          </tr> -->
         </tbody>
         <thead>
           <tr>
@@ -434,9 +431,8 @@
 
       <h1 class="text-4xl font-extrabold tracking-tight text-white border-b border-gray-800 pb-4" id="redlist">Buses to
         Look Out for</h1>
-      <b>This section was updated on Monday, November 23, 2026.</b> Active and inactive buses were retrieved from <a
-        href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
-      <a href="https://transsee.ca">Transsee</a>.<br>
+      <b>This section was updated on Tuesday, December 22, 2026.</b> Active and inactive buses were retrieved from <a
+        href="https://pantographapp.com">Pantograph</a> and <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
       <p class="text-gray-300 leading-relaxed">The 8500 series (Orion VII 32') were replaced by 30 ENC E-Z Rider II BRT
         units. It is unclear when the 94 hybrid and 18 electric (12 40' and 6 60') buses will arrive that will replace
@@ -461,28 +457,27 @@
         <details>
           <summary class="highlighted-en">Endangered</summary>
           Santa Clara County:
-          <span class="Splatoon2">0130 series (2010-11) (61/70): 0131-0132, 0134-0147, 0150-0155, 0157, 0159-0162,
-            0165-0181, 0183-0188, 0190-0199</span> <s></s><br>
+          <span class="Splatoon2">0130 series (2010-11) (57/70): 0131-0132, 0134-0138, 0140-0147, 0150-0155, 0157, 0159-0161,
+            0165-0168, 0170-0181, 0183-0188, 0190-0199,</span> <s>0139, 0162, 0169</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-vl">Vulnerable</summary>
           San Francisco:
-          <span class="Splatoon2">8600 series (50/62): 8601-8608, 8610-8612, 8614-8625, 8627-8632, 8635-8639, 8641-8643,
-            8645-8646, 8648-8654, 8657, 8659, 8661-8662</span> <s></s><br>
+          <span class="Splatoon2">8600 series (52/62): 8601-8612, 8614-8624, 8627-8633, 8635-8639, 8641-8643,
+            8645-8646, 8648-8654, 8657, 8659, 8661-8662,</span> <s>8625</s><br>
           San Mateo County:
-          <span class="Splatoon2">400 series (2009-10) (65/91): 400-408, 410-433, 435-443, 446-461, 463-469,</span>
-          <s>444-445</s><br>
+          <span class="Splatoon2">400 series (2009-10) (60/91): 400-403, 405-408, 410-422, 424-433, 436-440, 442-443, 445-451, 453-458, 460-461, 463-469,</span> <s>404, 423, 435, 441, 444, 452, 459</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-nt">Near threatened</summary>
           San Mateo County:
-          <span class="Splatoon2">500 series (2010) (37/40): 500-512, 514-517, 519-529, 531-539,</span> <s>513</s><br>
+          <span class="Splatoon2">500 series (2010) (32/40): 500, 503-512, 514-517, 519-527, 529, 531-536, 539,</span> <s>501-502, 513, 528, 537-538</s><br>
           Santa Clara County:
-          <span class="Splatoon2">0200 series (2011) (19/20): 0201-0218, 0220</span> <s></s><br>
+          <span class="Splatoon2">0200 series (2011) (19/20): 0201-0216, 0218-0220,</span> <s>0217</s><br>
           <span class="Splatoon2">4400 series (2014) (15/15)</span> <s></s><br>
         </details>
       </div>
@@ -505,16 +500,16 @@
         <details>
           <summary>Electric buses</summary>
           San Francisco:
-          <span class="Splatoon2">2021 New Flyer electric buses (2/3): 5002-5003,</span> <s>5001</s><br>
-          <span class="Splatoon2">2021 BYD electric buses (1/3): 5005,</span> <s>5004, 5006</s><br>
+          <span class="Splatoon2">2021 New Flyer electric buses (3/3)</span> <s></s><br>
+          <span class="Splatoon2">2021 BYD electric buses (3/3)</span> <s></s><br>
           <span class="Splatoon2">2021 Proterra electric buses (0/3)</span><br>
-          <span class="Splatoon2">2022 Nova Bus electric buses (1/3): 5012,</span> <s>5010-5011</s><br>
+          <span class="Splatoon2">2022 Nova Bus electric buses (2/3): 5011-5012,</span> <s>5010</s><br>
           <span class="Splatoon2">2026 Gillig electric buses (1/5): 5017</span> <s></s><br>
           San Mateo County:
-          <span class="Splatoon2">1000 series (2022-23) (13/17): 1000, 1002-1005, 1007, 1010-1016,</span>
-          <s>1001, 1008-1009</s><br>
-          <span class="Splatoon2">3000 series (2023, 2025) (10/118): 3000, 3002-3009, <span
-              style="color:green">3010</span>,</span> <s>3001</s><br>
+          <span class="Splatoon2">1000 series (2022-23) (14/17): 1000-1002, 1004-1005, 1007, 1009-1016,</span>
+          <s>1003, 1008</s><br>
+          <span class="Splatoon2">3000 series (2023, 2025) (8/118): 3002-3003, 3005-3008, <span
+              style="color:green">3010, 3013</span>,</span> <s>3000, 3004, 3009</s><br>
           Santa Clara County:
           <span class="Splatoon2">5500 series (2025) (33/35): 5501-5505, 5507-5534</span><br>
         </details>

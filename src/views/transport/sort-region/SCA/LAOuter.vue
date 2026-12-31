@@ -273,7 +273,7 @@
 
       <h1 class="text-4xl font-extrabold tracking-tight text-white border-b border-gray-800 pb-4" id="redlist">Buses to
         Look Out for</h1>
-      <b>This section was updated on Sunday, November 29, 2026.</b> Active and inactive buses were retrieved from <a
+      <b>This section was updated on Wednesday, December 30, 2026.</b> Active and inactive buses were retrieved from <a
         href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
       <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
@@ -290,19 +290,19 @@
         <details>
           <summary class="highlighted-ex">Extinct</summary>
           San Diego County:
-          <span class="Splatoon2">NCTD 2330 series (2024) (0/12)</span> <s></s><br>
+          <span class="Splatoon2">MTS 1500 series (2019) (0/6)</span> <s></s><br>
         </details>
         <details>
           <summary class="highlighted-cr">Critically endangered</summary>
           Riverside County:
-          <span class="Splatoon2">RTA 31300 series (2013) (7/97): 31382-31383, 31385-31386, 31388, 31391, 31395,</span> <s>31384</s><br>
-          <span class="Splatoon2">RTA 31400 series (2014) (3/11): 31401-31402, 31405,</span> <s>31404, 31407, 31409</s><br>
+          <span class="Splatoon2">RTA 31300 series (2013) (8/97): 31382-31386, 31388, 31391, 31395</span> <s></s><br>
+          <span class="Splatoon2">RTA 31400 series (2014) (4/11): 31401, 31404-31405, 31409,</span> <s>31402, 31407</s><br>
           <s></s><br>
           Orange County:
           <span class="Splatoon2">5500 series (2006-07) (4/173): 5509, 5513-5514, 5519</span>
           <s></s><br>
           San Diego County:
-          <span class="Splatoon2">NCTD 1100 series (2000) (3/53): 1139, 1141, 1145,</span> <s>1138</s><br>
+          <span class="Splatoon2">NCTD 1100 series (2000) (2/53): 1138, 1141,</span> <s>1139, 1145</s><br>
           <span class="Splatoon2">MTS 2900 series (2012) (1/27): 2912</span> <s></s><br>
         </details>
       </div>
@@ -310,18 +310,18 @@
         <details>
           <summary class="highlighted-en">Endangered</summary>
           Orange County:
-          <span class="Splatoon2">5120 series (2008) (13/30): 5121-5122, 5125-5128, 5130-5133, 5135-5144, 5145,</span> <s>5134, 5145, 5147, 5150</s><br>
+          <span class="Splatoon2">5120 series (2008) (22/30): 5121-5122, 5124-5127, 5132-5133, 5136-5139, 5141-5150,</span> <s>5128, 5131-5132, 5134-5135</s><br>
           Ventura County:
           <span class="Splatoon2">Thousand Oaks 2008 buses (1/4): 554038</span><br>
+          San Diego County:
+          <span class="Splatoon2">MTS 800 series (2013) (6/28): 813-814, 816, 823, 825-826,</span> <s>802, 805-807, 809, 812, 817-818, 828</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-vl">Vulnerable</summary>
           Ventura County:
-          <span class="Splatoon2">Gold Coast 3500 series (2008-2009) (11/17): 3503-3504, 3506, 3508-3510, 3512-3516,</span> <s>3505, 3511</s><br>
-          San Diego County:
-          <span class="Splatoon2">MTS 800 series (2013) (14/28): 802, 806-807, 809, 812-814, 816-818, 823, 825-826, 828,</span> <s>805</s><br>
+          <span class="Splatoon2">Gold Coast 3500 series (2008-2009) (11/17): 3503-3506, 3508-3510, 3513-3516,</span> <s>3511-3512</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -333,36 +333,40 @@
         <details>
           <summary class="highlighted-lc">Least concern</summary>
           San Diego County:
-          <span class="Splatoon2">MTS 420 series (2026) (15/33): 421-427, 430-432, 439-440, 444, 448-449</span><br>
+          <span class="Splatoon2">MTS 420 series (2026) (25/33): 421-435, 438-444, 447-449</span><br>
         </details>
       </div>
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-dd">Data deficient</summary>
           Orange County:
-          <span class="Splatoon2">7530 series (2008) (41/63): 7530-7532, 7535-7538, 7540, 7542, 7544-7545, 7549-7551, 7554-7563, 7565, 7567-7571, 7573, 7575-7582, 7585, 7592,</span> <s>7541, 7547, 7552, 7586-7587, 7589-7591</s><br>
+          <span class="Splatoon2">7530 series (2008) (42/63): 7530-7532, 7535-7537, 7540-7542, 7544-7545, 7547, 7549-7552, 7554-7560, 7562-7563, 7565, 7567-7568, 7570-7571, 7575-7582, 7585, 7590-7592,</span> <s>7538, 7561, 7569, 7573, 7587, 7589</s><br>
           Ventura County:
           <span class="Splatoon2">Simi Valley 2014 40' buses (2/3): 4529-4530,</span> <s>4531</s><br>
-          <span class="Splatoon2">Simi Valley 2014 35' buses (2/3): 4532, 4534</span> <s></s><br>
+          <span class="Splatoon2">Simi Valley 2014 35' buses (1/3): 4532,</span> <s>4534</s><br>
           San Bernardino County:
-          <span class="Splatoon2">Omnitrans 2009 buses (21/27): 1201-1204, 1206-1209, 1211-1219, 1221-1222, 1224-1225,</span> <s>1220</s><br>
-          <span class="Splatoon2">Omnitrans 6000 series (2012, 2018) (13/15): 6001, 6003-6014,</span> <s>6015</s><br>
+          <span class="Splatoon2">Omnitrans 2009 buses (21/27): 1201-1204, 1206-1209, 1211-1214, 1216-1222, 1224-1225,</span> <s>1215</s><br>
+          <span class="Splatoon2">Omnitrans 6000 series (2012, 2018) (13/15): 6003-6015,</span> <s>6001</s><br>
           San Diego County:
-          <span class="Splatoon2">NCTD 2500 series (2007) (10/12): 2501-2510,</span> <s>2511</s><br>
-          <span class="Splatoon2">NCTD 2600 series (2012) (24/30): 2601-2614, 2617, 2621-2628, 2630,</span>
-          <s>2615-2616, 2618-2620, 2629</s><br>
+          <span class="Splatoon2">NCTD 2500 series (2007) (10/12): 2501-2505, 2507-2511,</span> <s>2506</s><br>
+          <span class="Splatoon2">NCTD 2600 series (2012) (25/30): 2601-2605, 2607-2613, 2616, 2618-2624, 2626-2630,</span> <s>2606, 2614-2615, 2617, 2625</s><br>
+          Riverside County:
+          <span class="Splatoon2">SunLine ex-RTA buses (11/15): 640-641, 643-645, 648, 650-654</span><br>
         </details>
       </div>
       <div class="accordion-electric">
         <details>
           <summary>Electric buses</summary>
           Riverside County:
-          <span class="Splatoon2">RTA 32600 series (2026) (1/5): 32602</span> <s></s><br>
+          <span class="Splatoon2">RTA 32600 series (2026) (2/5): 32602, 32604</span> <s></s><br>
+          <span class="Splatoon2">SunLine 2018 buses (4/5): FC8 - FC9, FC11 - FC12</span>
+          <span class="Splatoon2">SunLine bus FC19 (2015): Yes</span><br>
+          <span class="Splatoon2">SunLine bus FC39 (2026): Yes</span><br>
           Orange County:
-          <span class="Splatoon2">1110 series (2018) (8/10): 1111-1118,</span> <s>1119-1120</s><br>
-          <span class="Splatoon2">1120 series (2026) (8/40): 1121-1136, 1138-1139, 1142</span><br>
-          <span class="Splatoon2">1200 series (2021-22) (4/10): 1201-1203, 1205,</span> <s>1206-1210</s><br>
-          <span class="Splatoon2">1210 series (2026) (9/10): 1211-1215, 1217-1220,</span> <s>1216</s><br>
+          <span class="Splatoon2">1110 series (2018) (1/10): 1111,</span> <s>1112-1120</s><br>
+          <span class="Splatoon2">1120 series (2026) (32/40): 1121-1151, 1153</span><br>
+          <span class="Splatoon2">1200 series (2021-22) (3/10): 1202, 1205-1206,</span> <s>1201, 1203, 1207-1208, 1210</s><br>
+          <span class="Splatoon2">1210 series (2026) (7/10): 1211-1213, 1215, 1217-1218, 1220,</span> <s>1214, 1216, 1219</s><br>
           Ventura County:
           <span class="Splatoon2">VCTC 2024 buses (0/5)</span> <s></s><br>
           <span class="Splatoon2">Simi Valley 4540 series (5/6): 4541-4545,</span> <s>4540</s><br>
@@ -370,16 +374,16 @@
           <span class="Splatoon2">VVTA 300 series electric buses (2019, 2022) (7/12): 302, 305, 307-310, 312,</span>
           <s>311</s><br>
           <span class="Splatoon2">VVTA 300 series hydrogen buses (2025-26) (4/13): 313, 316-317, 321</span><br>
-          <span class="Splatoon2">Omnitrans 2500 series (2021) (3/4): 2502-2504,</span> <s>2503</s><br>
+          <span class="Splatoon2">Omnitrans 2500 series (2021) (4/4)</span> <s></s><br>
           <span class="Splatoon2">Omnitrans 3000 series (2024) (4/4)</span> <s></s><br>
           <span class="Splatoon2">Omnitrans 6100 series (2025) (18/18)</span><br>
           San Diego County:
-          <span class="Splatoon2">NCTD 2220 series (2022) (3/6): 2224-2226,</span> <s>2222-2223</s><br>
+          <span class="Splatoon2">NCTD 2220 series (2022) (1/6): 2226,</span> <s>2223-2225</s><br>
+          <span class="Splatoon2">NCTD 2330 series (2024) (1/12): 2331</span> <s></s><br>
           <span class="Splatoon2">NCTD 2440 series (2025) (0/23)</span> <s></s><br>
-          <span class="Splatoon2">MTS 1500 series (2019) (0/6)</span> <s></s><br>
-          <span class="Splatoon2">MTS 1600 series (2020-21) (5/7): 1601, 1603-1606,</span> <s>1602, 1607</s><br>
-          <span class="Splatoon2">MTS 7550 series (2023) (7/12): 7551, 7553-7554, 7557-7558, 7560-7561,</span> <s>7552, 7555, 7559, 7562</s><br>
-          <span class="Splatoon2">MTS 7600 series (2025) (11/13): 7601, 7603-7612,</span> <s>7602, 7613</s><br>
+          <span class="Splatoon2">MTS 1600 series (2020-21) (3/7): 1603-1605,</span> <s>1601-1602, 1606-1607</s><br>
+          <span class="Splatoon2">MTS 7550 series (2023) (7/12): 7551, 7553-7555, 7557, 7560-7561,</span> <s>7552, 7558-7559</s><br>
+          <span class="Splatoon2">MTS 7600 series (2025) (10/13): 7601, 7603-7611,</span> <s>7612-7613</s><br>
         </details>
       </div>
 

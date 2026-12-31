@@ -184,15 +184,14 @@
         </tbody>
       </table>
 
-      <h3 class="text-2xl font-semibold text-indigo-400" id="etran">Southern Nevada Transit Coalition</h3>
+      <h3 class="text-2xl font-semibold text-indigo-400" id="snvtc">Southern Nevada Transit Coalition</h3>
       <p class="text-gray-300 leading-relaxed">Silver Rider Transit serves the cities of rural Clark County, like
         Laughlin, Mesquite, and Boulder City. Laughlin received 5 2021-22 New Flyer XDE40 buses.</p>
 
       <h1 class="text-4xl font-extrabold tracking-tight text-white border-b border-gray-800 pb-4" id="redlist">Buses to
         Look Out for</h1>
-      <b>This section was updated on Monday, November 23, 2026.</b> Active and inactive buses were retrieved from <a
-        href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
-      <a href="https://transsee.ca">Transsee</a>.<br>
+      <b>This section was updated on Tuesday, December 22, 2026.</b> Active and inactive buses were retrieved from <a
+        href="https://pantographapp.com">Pantograph</a> and <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
       <div class="accordion-redlist">
         <details>
@@ -200,12 +199,13 @@
         </details>
         <details>
           <summary class="highlighted-cr">Critically endangered</summary>
+          <span class="Splatoon2">RTCSNV 15600 series (2015) (2/35): 15613, 15620</span><br>
         </details>
       </div>
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-en">Endangered</summary>
-          <span class="Splatoon2">RTCSNV 15600 series (2015) (/30):</span><br>
+          <span class="Splatoon2">RTCSNV 15700 series (2015) (10/20): 15704, 15706, 15709-15713, 15716-15717, 15719</span><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -221,11 +221,11 @@
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-lc">Least concern</summary>
-          <span class="Splatoon2">RTCSNV 25800 series (2025) (/10):</span><br>
-          <span class="Splatoon2">RTCSNV 26600 series (2026) (/46):</span><br>
-          <span class="Splatoon2">RTCSNV 26800 series (2026) (/12):</span><br>
-          <span class="Splatoon2">RTCSNV 27600 series (2026) (/19):</span><br>
-          <span class="Splatoon2">RTCSNV 27700 series (2026) (/31):</span><br>
+          <span class="Splatoon2">RTCSNV 25800 series (2025) (10/10)</span><br>
+          <span class="Splatoon2">RTCSNV 26600 series (2026) (44/46): 26601-26618, 26620-26643, 26645-26646</span><br>
+          <span class="Splatoon2">RTCSNV 26800 series (2026) (9/12): 26801-26805, 26807-26810</span><br>
+          <span class="Splatoon2">RTCSNV 27600 series (2026) (19/19)</span><br>
+          <span class="Splatoon2">RTCSNV 27700 series (2026) (13/31): 27701-27704, 27707-27715</span><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -237,10 +237,10 @@
       <div class="accordion-electric">
         <details>
           <summary>Electric buses</summary>
-          <span class="Splatoon2">RTCSNV 22600 series (2023) (/2):</span><br>
-          <span class="Splatoon2">RTCSNV 23600 series (2023) (/4):</span><br>
-          <span class="Splatoon2">RTCSNV 24700 series (2024) (/7):</span><br>
-          <span class="Splatoon2">RTCSNV 25700 series (2025) (/15):</span><br>
+          <span class="Splatoon2">RTCSNV 22600 series (2023) (2/2)</span><br>
+          <span class="Splatoon2">RTCSNV 23600 series (2023) (2/4): 23602-23603</span><br>
+          <span class="Splatoon2">RTCSNV 24700 series (2024) (6/7): 24701-24706</span><br>
+          <span class="Splatoon2">RTCSNV 25700 series (2025) (15/15)</span><br>
 
         </details>
       </div>

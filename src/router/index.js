@@ -53,7 +53,13 @@ const router = createRouter({
     {
       path: '/transport/sort-mftr/busMftr',
       name: 'busMftr',
-      component: () => import('../views/transport/sort-mftr/busMftr.vue'),
+      component: () => import('../views/transport/sort-features/busMftr.vue'),
+    },
+
+    {
+      path: '/transport/sort-features/bus-seats',
+      name: 'bus-seats',
+      component: () => import('../views/transport/sort-features/bus-seats.vue'),
     },
 
     {

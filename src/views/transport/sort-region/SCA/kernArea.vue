@@ -242,9 +242,8 @@
       </table>
 
       <h1 class="text-4xl font-extrabold tracking-tight text-white border-b border-gray-800 pb-4" id="redlist">Buses to Look Out for</h1>
-      <b>This section was updated on Monday, November 23, 2026.</b> Active and inactive buses were retrieved from <a
-        href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
-      <a href="https://transsee.ca">Transsee</a>.<br>
+      <b>This section was updated on Tuesday, December 22, 2026.</b> Active and inactive buses were retrieved from <a
+        href="https://pantographapp.com">Pantograph</a> and <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
       SBMTD retired its last 2004 29' buses on March 2, 2026, with bus 708 making its last run on routes 5 and 14.
       <div class="accordion-redlist">
@@ -256,7 +255,7 @@
           Kern County:
           <span class="Splatoon2">2012 buses (4/12): 1037, 1041, 1043, 1046</span> <s></s><br>
           Santa Barbara County:
-          <span class="Splatoon2">ex-SamTrans buses (2003) (6/17): 437-438, 440, 444-446,</span> <s>450</s><br>
+          <span class="Splatoon2">ex-SamTrans buses (2003) (5/17): 440, 444-446, 450,</span> <s>437-438</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -286,21 +285,21 @@
           <summary class="highlighted-dd">Data deficient</summary>
           Santa Barbara County:
           <span class="Splatoon2">2006 29' diesel buses (3/3)</span> <s></s><br>
-          <span class="Splatoon2">900 series (2007, 2011) (12/15): 900-905, 908-910, 912, 914-915,</span> <s>906,
-            913</s><br>
+          <span class="Splatoon2">900 series (2007, 2011) (12/15): 900-903, 905, 908-910, 912-915,</span> <s>904</s><br>
           <span class="Splatoon2">2009 29' hybrid buses (3/3)</span> <s></s><br>
           <span class="Splatoon2">2011 40' diesel buses (6/7): 615-618, 620-621,</span> <s>619</s><br>
-          <span class="Splatoon2">1000 series (2014) (2/3): 1001-1002,</span> <s>1003</s><br>
+          <span class="Splatoon2">1000 series (2014) (0/3)</span> <s></s><br>
         </details>
       </div>
       <div class="accordion-electric">
         <details>
           <summary>Electric buses</summary>
           Kern County:
-          <span class="Splatoon2">H2100 series (2021) (2/5): H2102-H2103,</span> <s>H2101, H2104-H2105</s><br>
+          <span class="Splatoon2">H2100 series (2021) (5/5)</span> <s></s><br>
           Santa Barbara County:
-          <span class="Splatoon2">30 series (2017) (10/14): 31-38, 41-42</span> <s></s><br>
+          <span class="Splatoon2">30 series (2017) (9/14): 31-38, 41,</span> <s>42</s><br>
           <span class="Splatoon2">2022 buses (0/9)</span><br>
+          <span class="Splatoon2">850 series (2026) (?/?)</span>
         </details>
       </div>
 

@@ -236,10 +236,10 @@
           Marin County:
           <span class="Splatoon2">MT 1760 series (2017) (2/2)</span><br>
           <span class="Splatoon2">MT 1860 series (2018) (2/2)</span><br>
-          <span class="Splatoon2">GGT 900 series (2010, 2012, 2014) (35/80): 934-944, 956-968, 970-980,</span> <s>950-952</s><br>
+          <span class="Splatoon2">GGT 900 series (2010, 2012, 2014) (37/80): 934-944, 956-980,</span> <s>950-952</s><br>
           Sonoma County:
           <span class="Splatoon2">PT 2011 buses (4/4)</span> <s></s><br>
-          <span class="Splatoon2">SCT OBI VII EPA10 CNG (2012) (3/4): 214, 216-217,</span> <s>215</s><br>
+          <span class="Splatoon2">SCT OBI VII EPA10 CNG (2012) (4/4)</span> <s></s><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -259,6 +259,8 @@
         <details>
           <summary>Electric buses</summary>
           Sonoma County:
+          <span class="Splatoon2">SCT 500 series 30' buses (2018, 2020, 2022) (6/6)</span>
+          <span class="Splatoon2">SCT 500 series 35' buses (2023, 2025-2026) (5/6): 507-508, 510-511</span>
           <span class="Splatoon2">SCT 2026 40' buses (7/7)</span><br>
           Marin County:
           <span class="Splatoon2">MT 1800 series (2018) (2/2)</span><br>

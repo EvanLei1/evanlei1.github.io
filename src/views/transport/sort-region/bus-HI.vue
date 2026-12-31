@@ -117,15 +117,20 @@
         </tbody>
       </table>
 
-      <h3 class="text-2xl font-semibold text-indigo-400" id="etran">Maui Bus</h3>
+      <h3 class="text-2xl font-semibold text-indigo-400" id="kaua'i">The Kaua'i Bus</h3>
+      <p class="text-gray-300 leading-relaxed">Serves the island of Kaua'i.</p>
+
+      <h3 class="text-2xl font-semibold text-indigo-400" id="hele-on">Hele-On</h3>
+      <p class="text-gray-300 leading-relaxed">Serves the island of Hawaii. Some buses were donated from Honolulu TheBUs.</p>
+
+      <h3 class="text-2xl font-semibold text-indigo-400" id="maui">Maui Bus</h3>
       <p class="text-gray-300 leading-relaxed">Serves the island of Maui. It has a variety of models, like the ElDorado
         and Gillig buses serving this island.</p>
 
       <h1 class="text-4xl font-extrabold tracking-tight text-white border-b border-gray-800 pb-4" id="redlist">Buses to
         Look Out for</h1>
-      <b>This section was updated on Monday, November 23, 2026.</b> Active and inactive buses were retrieved from <a
-        href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
-      <a href="https://transsee.ca">Transsee</a>.<br>
+      <b>This section was updated on Tuesday, December 22, 2026.</b> Active and inactive buses were retrieved from <a
+        href="https://pantographapp.com">Pantograph</a> and <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
       <div class="accordion-redlist">
         <details>
@@ -138,8 +143,8 @@
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-en">Endangered</summary>
-          <span class="Splatoon2">TheBus 500 series (2003-04) (29/55): 504, 506, 508-510, 512-513, 515, 519-521, 523,
-            525-526, 528-529, 531-532, 534-536, 538-539, 541, 543, 545, 547, 549, 551</span><br>
+          <span class="Splatoon2">TheBus 500 series (2003-04) (29/55): 504, 506, 508-509, 512-513, 515, 519-521, 523,
+            525-526, 528-532, 534-536, 538-539, 541, 543, 545, 547, 549, 551</span><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -151,8 +156,8 @@
         <details>
           <summary class="highlighted-nt">Near threatened</summary>
           <span class="Splatoon2">TheBus 900 series (2006) (36/40): 901-910, 912-918, 920, 922-924, 926-940</span><br>
-          <span class="Splatoon2">TheBus 2007 series (9/9)</span><br>
-          <span class="Splatoon2">TheBus 150 series (2009) (7/10): 151, 153, 155-156, 158-160</span><br>
+          <span class="Splatoon2">TheBus 2007 buses (9/9)</span><br>
+          <span class="Splatoon2">TheBus 150 series (2009) (8/10): 151, 153-156, 158-160</span><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -160,7 +165,7 @@
           <summary class="highlighted-lc">Least concern</summary>
           <span class="Splatoon2">TheBus 50 series (2010) (10/10)</span><br>
           <span class="Splatoon2">TheBus 160 series (2010) (18/20): 161-165, 168-180</span><br>
-          <span class="Splatoon2">TheBus 200 series (2010) (23/24): 201-211, 213-224</span><br>
+          <span class="Splatoon2">TheBus 200 series (2010) (22/24): 201-203, 205-211, 213-224</span><br>
           <span class="Splatoon2">TheBus 60 series (2012) (8/8)</span><br>
 
         </details>
@@ -168,7 +173,7 @@
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-dd">Data deficient</summary>
-          <span class="Splatoon2">Maui 400 series (2014) (2/10): 407-408</span><br>
+          <span class="Splatoon2">Maui 400 series (2014) (4/10): 406-409</span><br>
 
         </details>
       </div>

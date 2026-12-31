@@ -267,9 +267,8 @@
 
       <h1 class="text-4xl font-extrabold tracking-tight text-white border-b border-gray-800 pb-4" id="redlist">Buses to
         Look Out for</h1>
-      <b>This section was updated on Friday, November 27, 2026.</b> Active and inactive buses were retrieved from <a
-        href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
-      <a href="https://transsee.ca">Transsee</a>.<br>
+      <b>This section was updated on Wednesday, December 30, 2026.</b> Active and inactive buses were retrieved from <a
+        href="https://pantographapp.com">Pantograph</a> and <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
       <p class="text-gray-300 leading-relaxed">Santa Monica's Big Blue Bus 5300 series were inactive since September 15,
         2026. The GE40LFR buses of Torrance Transit were withdrawn on June 25.
@@ -281,6 +280,7 @@
           <summary class="highlighted-ex">Extinct</summary>
           <span class="Splatoon2">SMBBB 5300 series (2010-11) (0/21)</span> <s></s><br>
           <span class="Splatoon2">Foothill 3000 series (2020) (0/2)</span> <s></s><br>
+          <span class="Splatoon2">LADOT 17300 series (2017) (0/4)</span> <s></s><br>
           <span class="Splatoon2">LADOT 20300 series (2020) (0/26)</span> <s></s><br>
           <span class="Splatoon2">LACMTA 19000 series (2020) (0/5)</span> <s></s><br>
           <span class="Splatoon2">Santa Clarita 2007 buses (0/2)</span> <s></s><br>
@@ -288,14 +288,14 @@
         <details>
           <summary class="highlighted-cr">Critically endangered</summary>
           <span class="Splatoon2">Foothill F1700 series (2009) (1/30): F1701,</span> <s>F1700</s><br>
-          <span class="Splatoon2">Foothill F1800 series (2010) (4/12): F1800, F1804-F1805, F1807,</span> <s>F1802, F1806, F1810-F1811</s><br>
+          <span class="Splatoon2">Foothill F1800 series (2010) (4/12): F1800, F1804-F1805, F1807,</span> <s>F1802, F1811</s><br>
 
         </details>
       </div>
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-en">Endangered</summary>
-          <span class="Splatoon2">Torrance 2011 buses (14/20): 313, 315-319, 321-327, 329,</span> <s>320, 328</s><br>
+          <span class="Splatoon2">Torrance 2011 buses (9/20): 320, 322-329,</span> <s>313, 315-319, 321</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -306,19 +306,19 @@
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-nt">Near threatened</summary>
-          <span class="Splatoon2">LACMTA 9500 series (2007-08) (81/95): 9500-9519, 9521-9523, 9525-9549, 9551-9555, 9557, 9560-9568, 9570-9571, 9573-9574, 9578, 9580-9583, 9585-9593,</span> <s>9520, 9550, 9556, 9558-9559, 9564, 9569, 9575-9576, 9584</s><br>
+          <span class="Splatoon2">LACMTA 9500 series (2007-08) (77/95): 9500-9507, 9509-9510, 9512-9523, 9525-9533, 9535-9537, 9539, 9541-9542, 9544-9554, 9556-9562, 9564-9569, 9571, 9573-9575, 9578-9585, 9588, 9591-9593,</span> <s>9508, 9511, 9534, 9538, 9540, 9543, 9555, 9563, 9570, 9572, 9586-9587, 9589-9590</s><br>
           <span class="Splatoon2">LADOT 11400 series (2011) (2/2)</span> <s></s><br>
-          <span class="Splatoon2">Torrance 2012 buses (7/9): 331-337,</span> <s>330, 338</s><br>
+          <span class="Splatoon2">Torrance 2012 buses (6/9): 330-332, 335-336, 338,</span> <s>333-334, 337</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-lc">Least concern</summary>
-          <span class="Splatoon2">LADOT 12300 series 35' buses (2012) (12/14): 12301-12304, 12306-12307, 12309-12314,</span> <s>12305, 12308</s><br>
-          <span class="Splatoon2">LADOT 12300 series 32' buses (2012) (20/22): 12315-12317, 12319-12323, 12325-12336,</span> <s>12318</s><br>
-          <span class="Splatoon2">LADOT 12400 series (2012) (86/93): 12401-12416, 12418-12425, 12427-12428, 12430, 12432-12439, 12441-12466, 12468-12491, 12493,</span> <s>12417, 12426, 12431, 12440, 12467, 12492</s><br>
+          <span class="Splatoon2">LADOT 12300 series 35' buses (2012) (11/14): 12301-12304, 12306-12308, 12310-12312, 12314,</span> <s>12305, 12309, 12313</s><br>
+          <span class="Splatoon2">LADOT 12300 series 32' buses (2012) (18/22): 12315-12317, 12319-12322, 12325-12333, 12335-12336,</span> <s>12318, 12323, 12334</s><br>
+          <span class="Splatoon2">LADOT 12400 series (2012) (85/93): 12401-12406, 12408-12428, 12430, 12432-12462, 12464, 12466-12487, 12489-12493,</span> <s>12407, 12431, 12463, 12465, 12488</s><br>
           <span class="Splatoon2">LADOT 13400 series (2012) (3/3)</span> <s></s><br>
-          <span class="Splatoon2">LADOT 13300 series 32' buses (2013) (21/22): 13301-13310, 13312-13322,</span> <s>13311</s><br>
+          <span class="Splatoon2">LADOT 13300 series 32' buses (2013) (19/22): 13301-13303, 13305-13311, 13313-13318, 13320-13322,</span> <s>13304, 13312, 13319</s><br>
           <span class="Splatoon2">LADOT 13300 series 35' buses (2013) (6/6)</span> <s></s><br>
           <span class="Splatoon2">Pasadena 2013 buses (10/10)</span> <s></s><br>
           <span class="Splatoon2">Pasadena 2014 buses (5/7): 3292-3293, 3296-3298</span> <s></s><br>
@@ -329,35 +329,33 @@
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-dd">Data deficient</summary>
-          <span class="Splatoon2">LACMTA 8100 series (2008-10) (53/301): 8217, 8290, 8339, 8343, 8346-8347, 8349-8362, 8364-8372, 8375-8383, 8385-8399,</span> <s>8342, 8345, 8373-8374</s><br>
-          <span class="Splatoon2">LACMTA 3100 series (2010) (16/50): 3101, 3104, 3106, 3108, 3110, 3112, 3115, 3120, 3123, 3128, 3130, 3132-3133, 3138, 3142, 3148,</span> <s>3105, 3116, 3140, 3145</s><br>
-          <span class="Splatoon2">LBT 2400 series (2005) (18/27): 2402-2403, 2406-2407, 2409-2413, 2415-2416, 2418-2419, 2422, 2424-2427,</span> <s>2420-2421</s><br>
-          <span class="Splatoon2">LBT 2500 series (2005) (19/22): 2501-2508, 2510-2517, 2519-2520, 2522,</span> <s>2509</s><br>
-          <span class="Splatoon2">LBT 2700 series (2007) (9/15): 2702-2703, 2705-2709, 2711-2713,</span> <s>2704</s><br>
-          <span class="Splatoon2">LBT 2900 series (2008) (18/25): 2902-2914, 2916, 2920, 2922, 2924-2925,</span> <s>2915, 2919</s><br>
+          <span class="Splatoon2">LACMTA 8100 series (2008-10) (50/301): 8339, 8346-8347, 8349-8354, 8356-8362, 8364-8383, 8385, 8387-8399,</span> <s>8217, 8290, 8342-8343, 8355, 8386</s><br>
+          <span class="Splatoon2">LACMTA 3100 series (2010) (18/50): 3101, 3104, 3108, 3110, 3112, 3115-3116, 3120, 3123, 3128, 3130, 3132-3133, 3138, 3140, 3142, 3145, 3148,</span> <s>3105-3106</s><br>
+          <span class="Splatoon2">LBT 2400 series (2005) (17/27): 2402-2403, 2406-2407, 2409-2413, 2415-2416, 2420-2422, 2425-2427,</span> <s>2418-2419, 2424</s><br>
+          <span class="Splatoon2">LBT 2500 series (2005) (18/22): 2501-2508, 2510-2514, 2516-2517, 2519-2520, 2522,</span> <s>2509, 2515</s><br>
+          <span class="Splatoon2">LBT 2700 series (2007) (11/15): 2702-2709, 2711-2713</span> <s></s><br>
+          <span class="Splatoon2">LBT 2900 series (2008) (11/25): 2902-2906, 2908-2910, 2912, 2916, 2925,</span> <s>2907, 2911, 2913-2915, 2919-2920, 2922, 2924</s><br>
           <span class="Splatoon2">SMBBB 2011 40' buses (9/9)</span> <s></s><br>
-          <span class="Splatoon2">Foothill F1900 series (2012) (13/14): F1900-F1904, F1906-F1913,</span> <s>F1905</s><br>
-          <span class="Splatoon2">Santa Clarita 2013 40' buses (4/11): 106-107, 109-110,</span> <s>103-104</s><br>
-          <span class="Splatoon2">Santa Clarita 2013 45' buses (2/6): 262, 264</span> <s></s><br>
+          <span class="Splatoon2">Foothill F1900 series (2012) (13/14): F1900-F1912,</span> <s>F1913</s><br>
+          <span class="Splatoon2">Santa Clarita 2013 40' buses (4/11): 104, 106-107, 110,</span> <s>109</s><br>
+          <span class="Splatoon2">Santa Clarita 2013 45' buses (4/6): 259, 261-262, 264</span> <s></s><br>
           <span class="Splatoon2">Glendale 2009 buses (8/9): B66-B73</span><br>
           <span class="Splatoon2">Glendale bus LC2 (2009): Yes</span><br>
-          <span class="Splatoon2">Culver 2009 buses (4/6): 7106, 7108-7110,</span> <s>7107, 7111</s><br>
-          <span class="Splatoon2">Culver 2011-2012 buses (19/20): 7112-7122, 7124-7131</span><br>
+          <span class="Splatoon2">Culver 2009 buses (5/6): 7106, 7108-7111,</span> <s>7107</s><br>
+          <span class="Splatoon2">Culver 2011-2012 buses (18/20): 7112-7122, 7124-7126, 7128-7131,</span> <s>7127</s><br>
         </details>
       </div>
       <div class="accordion-electric">
         <details>
           <summary>Electric buses</summary>
-          <span class="Splatoon2">LACMTA 10000 series (2021, 2024-25) (88/100): <span style="color:green">10005-10006,
-            10008-10062, 10064-10068, 10070-10078, 10080-10086, 10088-10092, 10094, 10096-10099</span>,</span> <s>10000-10001, 10003</s><br>
-          <span class="Splatoon2">LADOT 17300 series (2017) (1/4): 17304</span> <s></s><br>
-          <span class="Splatoon2">LADOT 21300 series (2021) (28/30): 21301-21315, 21317, 21319-21330,</span> <s>21316, 21318</s><br>
+          <span class="Splatoon2">LACMTA 10000 series (2021, 2024-25) (91/100): 10000, <span style="color:green">10005-10006,
+            10008-10062, 10064-10068, 10070-10078, 10080-10094, 10096-10099</span>,</span> <s>10001</s><br>
+          <span class="Splatoon2">LADOT 21300 series (2021) (30/30)</span> <s></s><br>
           <span class="Splatoon2">LADOT bus 21401 (2021): Yes</span><br>
-          <span class="Splatoon2">LADOT 22300 series (2022-23) (69/100): 22301-22304, 22306-22336, 22338-22346, 22348-22349, 22365-22376, 22378-22388,</span> <s>22305, 22337, 22347</s><br>
-          <span class="Splatoon2">Foothill 3100 series (2022, 2025) (42/52): 3100, 3102-3104, 3106-3109, 3111, 3113-3114, 3116, 3119-3120, 3122-3123, 3126-3132, <span style="color:green">3133-3151</span>,</span> <s>3101, 3110, 3112, 3115, 3125</s><br>
-          <span class="Splatoon2">LBT 1600 series (2016) (7/10): 1601-1605, 1607-1608</span> <s></s><br>
-          <span class="Splatoon2">LBT 16010 buses (2021) (12/14): 16011-16021, 16024,</span> <s>16022-16023</s><br>
-          <span class="Splatoon2">Culver 2021 buses (3/4): 7156-7157, 7159,</span> <s>7158</s><br>
+          <span class="Splatoon2">LADOT 22300 series (2022-23) (67/100): 22301-22310, 22312-22319, 22321-22345, 22348-22349, 22365-22374, 22376, 22378-22379, 22381-22389,</span> <s>22311, 22320, 22346-22347, 22375, 22380</s><br>
+          <span class="Splatoon2">LBT 1600 series (2016) (7/10): 1601-1604, 1607-1608, 1610,</span> <s>1605</s><br>
+          <span class="Splatoon2">LBT 16010 buses (2021) (12/14): 16011-16019, 16021, 16023-16024,</span> <s>16020</s><br>
+          <span class="Splatoon2">Culver 2021 buses (3/4): 7156-7157, 7159</span> <s></s><br>
           <span class="Splatoon2">Glendale 2025 buses (4/5): B06-B07, B09-B10</span><br>
           <span class="Splatoon2">Pasadena bus 5030 (2025): Yes</span><br>
         </details>

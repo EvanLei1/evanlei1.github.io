@@ -115,15 +115,15 @@
 
       <h1 class="text-4xl font-extrabold tracking-tight text-white border-b border-gray-800 pb-4" id="redlist">Buses to
         Look Out for</h1>
-      <b>This section was updated on Monday, November 23, 2026.</b> Active and inactive buses were retrieved from <a
-        href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
-      <a href="https://transsee.ca">Transsee</a>.<br>
+      <b>This section was updated on Tuesday, December 22, 2026.</b> Active and inactive buses were retrieved from <a
+        href="https://pantographapp.com">Pantograph</a> and <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
       <p class="text-gray-300 leading-relaxed">Buses made between 2005 and 2006 (0500 and 0600 series) will be retired
         and were replaced into 2400 and 1300 series buses, respectively.<br> The last remaining C40LF retired on June
         19. 2025. The last remaining 2006 C40LFR retired on March 6, 2026.
       </p>
-      <b><u>Note:</u></b> Visalia Transit buses were not updated as of November 2, 2026.<br>
+      <b><u>Note:</u></b> Visalia Transit buses were not updated as of November 2, 2026. Fresno Area Express were not
+      updated as of December 9 and Kings Area Regional Transit on December 17.<br>
 
       <div class="accordion-redlist">
         <details>

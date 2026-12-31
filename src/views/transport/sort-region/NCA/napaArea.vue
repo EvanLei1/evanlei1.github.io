@@ -170,9 +170,8 @@
 
       <h1 class="text-4xl font-extrabold tracking-tight text-white border-b border-gray-800 pb-4" id="redlist">Buses to
         Look Out for</h1>
-      <b>This section was updated on Monday, November 23, 2026.</b> Active and inactive buses were retrieved from <a
-        href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
-      <a href="https://transsee.ca">Transsee</a>.<br>
+      <b>This section was updated on Tuesday, December 22, 2026.</b> Active and inactive buses were retrieved from <a
+        href="https://pantographapp.com">Pantograph</a> and <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
       <b><u>Note: FAST buses were not updated as of June 30. It relies on manual observation and
           when the bus is online.</u></b>
@@ -188,11 +187,11 @@
         <details>
           <summary class="highlighted-en">Endangered</summary>
           Napa County:
-          <span class="Splatoon2">2013 35' buses (1/6): 143,</span> <s>141-142</s><br>
-          <span class="Splatoon2">2013 40' buses (2/4): 135, 137-138,</span> <s>136</s><br>
-          <span class="Splatoon2">200 series (2013) (4/5): 200-201, 203-204,</span> <s>202</s><br>
+          <span class="Splatoon2">2013 35' buses (2/6): 141, 143</span> <s></s><br>
+          <span class="Splatoon2">2013 40' buses (3/4): 135, 137-138</span> <s></s><br>
+          <span class="Splatoon2">200 series (2013) (4/5): 200-202, 204,</span> <s>203</s><br>
           Solano County:
-          <span class="Splatoon2">SolTrans 3900 series (2011) (6/21): 3902, 3904, 3914-3915, 3918-3919,</span> <s></s><br>
+          <span class="Splatoon2">SolTrans 3900 series (2011) (7/21): 3901-3902, 3906, 3910, 3914-3915, 3919,</span> <s>3904, 3918</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -209,18 +208,18 @@
         <details>
           <summary class="highlighted-lc">Least concern</summary>
           Napa County:
-          <span class="Splatoon2">2016-17 CNG 35' series (4/6): 205-206, 209-210,</span> <s>208</s><br>
+          <span class="Splatoon2">2016-17 CNG 35' series (4/6): 206, 208-210,</span> <s>205</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-dd">Data deficient</summary>
           Solano County:
-          <span class="Splatoon2">FAST 2007 buses (5/7): 07620-07621, 07629-07630, 07633</span> <s>07623</s><br>
+          <span class="Splatoon2">FAST 2007 buses (4/7): 07620, 07629-07630, 07633,</span> <s>07621, 07623</s><br>
           <span class="Splatoon2">FAST 2009 35' buses (1/3): 09626</span> <s></s><br>
           <span class="Splatoon2">FAST 2009 29' bus 09636: Yes</span><br>
           <span class="Splatoon2">FAST 2011 buses (3/3)</span> <s></s><br>
-          <span class="Splatoon2">FAST 2013 buses (5/6): 13640, 13642-13644, 13654,</span> <s>13641</s><br>
+          <span class="Splatoon2">FAST 2013 buses (3/6): 13640, 13644, 13654,</span> <s>13642-13643</s><br>
 
         </details>
       </div>
@@ -228,13 +227,13 @@
         <details>
           <summary>Electric buses</summary>
           Solano County:
-          <span class="Splatoon2">SolTrans 4500 series (2017, 2019) (2/4): 4501, 4503</span> <s>4500</s><br>
-          <span class="Splatoon2">SolTrans 4600 series (2025-2026) (7/12): 4601, 4605-4606, 4608-4610, 4612,</span> <s>4604, 4607, 4611</s><br>
+          <span class="Splatoon2">SolTrans 4500 series (2017, 2019) (4/4)</span> <s></s><br>
+          <span class="Splatoon2">SolTrans 4600 series (2025-2026) (3/12): 4604-4605, 4607,</span> <s>4601, 4606, 4608-4610, 4612</s><br>
           <span class="Splatoon2">FAST 2023 buses (3/3)</span><br>
 
           Napa County:
           <span class="Splatoon2">2022 BYD K7M-ER buses (2/5): 302, 304</span> <s></s><br>
-          <span class="Splatoon2">2025 electric buses (11/14): 330-334, 336-338, 340-342,</span> <s>335</s><br>
+          <span class="Splatoon2">2025 electric buses (6/14): 330-331, 333, 336, 340, 342,</span> <s>332, 334-335, 337-338, 341</s><br>
         </details>
       </div>
 

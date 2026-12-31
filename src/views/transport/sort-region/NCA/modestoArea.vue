@@ -330,8 +330,7 @@
       </table>
 
       <h3 class="text-2xl font-semibold text-indigo-400" id="blossomExp">Blossom Express</h3>
-      <p>There is a single fixed route from Modesto to the city of Ripon using 2 Gillig BRT Plus CNG 35' buses made
-        in
+      <p>There is a single fixed route from Modesto to the city of Ripon using 2 Gillig BRT Plus CNG 35' buses made in
         2012 and 2018 respectively.</p>
 
       <h3 class="text-2xl font-semibold text-indigo-400" id="Manteca">Manteca Transit</h3>
@@ -350,9 +349,8 @@
 
       <h1 class="text-4xl font-extrabold tracking-tight text-white border-b border-gray-800 pb-4" id="redlist">Buses to
         Look Out for</h1>
-      <b>This section was updated on Monday, November 23, 2026.</b> Active and inactive buses were retrieved from <a
-        href="https://pantographapp.com">Pantograph</a>, <a href="https://transittrack.net/">Transit Track</a>, and
-      <a href="https://transsee.ca">Transsee</a>.<br>
+      <b>This section was updated on Tuesday, December 22, 2026.</b> Active and inactive buses were retrieved from <a
+        href="https://pantographapp.com">Pantograph</a> and <a href="https://transsee.ca">Transsee</a>.<br>
       Fleet information was provided by Wikipedia and <a href="https://cptdb.ca">CPTDB</a>.
       <p>Buses made between 2003 and 2009 (203xx to 209xx series) were retired and were replaced into 223xx and 226xx
         series buses. The 208xx series (ex-START Orion VII NG CNG) retired in 2023, while the lone MCI 102-D3 bus 29914
@@ -366,15 +364,15 @@
         <details>
           <summary class="highlighted-cr">Critically endangered</summary>
           Stanislaus County:
-          <span class="Splatoon2">StanRTA 2003 35' buses (2/8): 20323-20324</span> <s></s><br>
-          <span class="Splatoon2">StanRTA 2009 buses (4/7): 20940, 20942, 20944, 20946,</span> <s></s><br>
+          <span class="Splatoon2">StanRTA 20320 series (2003) (2/8): 20323-20324</span> <s></s><br>
+          <span class="Splatoon2">StanRTA 20940 series (2009) (2/7): 20944, 20946,</span> <s>20940, 20942</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-en">Endangered</summary>
           Merced County:
-          <span class="Splatoon2">2012 buses (4/7): M-158-M-160, M-162,</span> <s>M-163</s><br>
+          <span class="Splatoon2">2012 buses (4/7): M-159 - M-160, M-162 - M-163,</span> <s>M-158</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -390,6 +388,8 @@
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-lc">Least concern</summary>
+          San Joaquin County:
+          <span class="Splatoon2">SJRTD 27400 series (2026) (4/?): 27401-27404</span>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -400,23 +400,23 @@
           <span class="Splatoon2">SJRTD 1400 series (2010) (2/2)</span> <s></s><br>
           <span class="Splatoon2">SJRTD 1000 series (2010-11) (2/8): 1007-1008</span><br>
           <span class="Splatoon2">SJRTD 12000 series (2012) (6/6)</span> <s></s><br>
-          <span class="Splatoon2">SJRTD 13400 series (2013) (19/20): 13401-13417, 13419-13420,</span> <s>13418</s><br>
-          <span class="Splatoon2">SJRTD 14600 series (2013) (5/6): 14602-14606,</span> <s>14601</s><br>
+          <span class="Splatoon2">SJRTD 13400 series (2013) (20/20)</span> <s></s><br>
+          <span class="Splatoon2">SJRTD 14600 series (2013) (4/6): 14603-14606,</span> <s>14601-14602</s><br>
         </details>
       </div>
       <div class="accordion-electric">
         <details>
           <summary>Electric buses</summary>
           Stanislaus County:
-          <span class="Splatoon2">StanRTA 2018 Proterra buses (2/5): 21875, 21877,</span> <s>21878</s><br>
+          <span class="Splatoon2">StanRTA 2018 Proterra buses (2/5): 21876, 21878,</span> <s>21875, 21877</s><br>
           <span class="Splatoon2">StanRTA 2026 Gillig buses (2/?): 22682-22683</span> <s></s><br>
 
           Merced County:
           <span class="Splatoon2">2023 New Flyer buses (4/5): 4001E, 4003E-4005E,</span> <s>4002E</s><br>
 
           San Joaquin County:
-          <span class="Splatoon2">SJRTD 16400 series (2016) (3/10): 16401, 16407, 16410</span> <s></s><br>
-          <span class="Splatoon2">SJRTD 18400 series (2018) (3/5): 18402, 18404-18405,</span> <s>18403</s><br>
+          <span class="Splatoon2">SJRTD 16400 series (2016) (1/10): 16410,</span> <s>16401, 16407</s><br>
+          <span class="Splatoon2">SJRTD 18400 series (2018) (3/5): 18402, 18404-18405</span> <s></s><br>
           <span class="Splatoon2">SJRTD 24400 series hydrogen buses (2024) (5/5)</span> <s></s><br>
 
         </details>

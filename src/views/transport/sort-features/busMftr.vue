@@ -7,6 +7,12 @@
         Bus Manufacturers
       </h1>
 
+      <h2 class="text-3xl font-bold text-white pt-2">BYD</h2>
+      <p class="text-gray-300 leading-relaxed">BYD is a Chinese bus company that makes electric buses around the world,
+        including the U.S. and Canada. There is a plant in Lancaster, California and another one in Canada for use in
+        North American markets. It makes double decker buses along with buses with 22-, 30-, 35-, 40-, 45-, and 60-foot
+        lengths.</p>
+
       <h2 class="text-3xl font-bold text-white pt-2">ENC</h2>
       <p class="text-gray-300 leading-relaxed">
         Founded as ElDorado National in the 1990s, it made high-floor buses called the MST and XHF of either diesel
@@ -18,11 +24,14 @@
 
       <h3 class="text-2xl font-semibold text-indigo-400">Axess</h3>
       <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
-        <li>San Francisco International Airport (secondhand from unknown) (40' CNG)</li>
+        <li>San Francisco International Airport (secondhand from PHX Airport) (40' CNG)</li>
         <li>Sonoma County Transit (40' CNG)</li>
         <li>Napa Valley Transit (35' CNG, 35' diesel, 40' diesel)</li>
         <li>Los Angeles Metro (40' CNG)</li>
         <li>GTrans (40' CNG)</li>
+        <li>San Luis Obispo Regional Transit Authority (ex-demo unit from 2011, decommissioned in 2024)</li>
+        <li>Kings Area Regional Transit (35' CNG)</li>
+        <li>Kern Transit</li>
       </ul>
 
       <h3 class="text-2xl font-semibold text-indigo-400">E-Z Rider</h3>
@@ -123,7 +132,11 @@
 
       <h5 class="text-lg font-medium text-gray-300">D35LF</h5>
       <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
-        <li>Santa Cruz Metro (1998, 2003 (converted to CNG))</li>
+        <li>Santa Cruz Metro (2003 (converted to CNG))</li>
+      </ul>
+
+      <h5 class="text-lg font-medium text-gray-300">D40LF</h5>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
         <li>North County Transit District (2000)</li>
       </ul>
 
@@ -146,20 +159,34 @@
         <li>Long Beach Transit (2004, 2005, 2007)</li>
       </ul>
 
-      <h4 class="text-xl font-medium text-gray-200">Low Floor Restyled</h4>
+      <h4 class="text-xl font-medium text-gray-200">Former</h4>
+
+      <h5 class="text-lg font-medium text-gray-300">DE35LF</h5>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>Marin Transit</li>
+        <li>Bus operator in Puerto Rico</li>
+      </ul>
+
+      <h5 class="text-lg font-medium text-gray-300">L40LF</h5>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>Valley Metro</li>
+        <li>Santa Monica's Big Blue Bus</li>
+      </ul>
+
+      <h3 class="text-2xl font-semibold text-indigo-400">Low Floor Restyled</h3>
       <p class="text-gray-300 leading-relaxed">
         Low Floor restyled was introduced in 2005 with a restyled front. The doors of these units were modified in
         about 2009. It was discontinued in 2014, with the last units taken by Valley Metro.
       </p>
 
-      <h5 class="text-lg font-medium text-gray-300">Active</h5>
+      <h4 class="text-xl font-medium text-gray-200">Active</h4>
 
-      <h6 class="text-base font-medium text-gray-400">C35LFR</h6>
+      <h5 class="text-lg font-medium text-gray-300">C35LFR</h5>
       <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
         <li>Glendale Beeline</li>
       </ul>
 
-      <h6 class="text-base font-medium text-gray-400">C40LFR</h6>
+      <h5 class="text-lg font-medium text-gray-300">C40LFR</h5>
       <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
         <li>Glendale Beeline</li>
         <li>San Diego MTS (2011-12)</li>
@@ -173,24 +200,29 @@
         <li>Santa Cruz Metro (2006 (ex-OCTA), 2012)</li>
       </ul>
 
-      <h6 class="text-base font-medium text-gray-400">GE40LFR</h6>
+      <h5 class="text-lg font-medium text-gray-300">GE40LFR</h5>
       <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
         <li>GTrans</li>
         <li>Montebello Bus Lines</li>
       </ul>
 
-      <h4 class="text-xl font-medium text-gray-200">Low Floor Advanced</h4>
+      <h4 class="text-xl font-medium text-gray-200">Former</h4>
+
+      <h5 class="text-lg font-medium text-gray-300">GE40LFR</h5>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>Torrance Transit</li>
+      </ul>
+
+      <h5 class="text-lg font-medium text-gray-300">L40LFR</h5>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>Valley Metro</li>
+      </ul>
+
+      <h3 class="text-2xl font-semibold text-indigo-400">Low Floor Advanced</h3>
       <p class="text-gray-300 leading-relaxed">
         Low Floor advanced was introduced in 2006 with a restyled front and was styled similar to the NABI BRT
         units. It was discontinued in about 2010.
       </p>
-
-      <h5 class="text-lg font-medium text-gray-300">Active</h5>
-
-      <h6 class="text-base font-medium text-gray-400">D40LFA</h6>
-      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
-        <li>Valley Metro (AZ, 2010)</li>
-      </ul>
 
       <div class="my-4">
         <a href="https://upload.wikimedia.org/wikipedia/commons/a/af/Westbound_121_2906.jpg" data-fancybox
@@ -200,12 +232,19 @@
         </a>
       </div>
 
-      <h6 class="text-base font-medium text-gray-400">GE40LFA</h6>
+      <h4 class="text-xl font-medium text-gray-200">Active</h4>
+
+      <h5 class="text-lg font-medium text-gray-300">D40LFA</h5>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>Valley Metro (AZ, 2010)</li>
+      </ul>
+
+      <h5 class="text-lg font-medium text-gray-300">GE40LFA</h5>
       <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
         <li>Long Beach Transit (2009)</li>
       </ul>
 
-      <h4 class="text-xl font-medium text-gray-200">Low Floor Invero</h4>
+      <h3 class="text-2xl font-semibold text-indigo-400">Low Floor Invero</h3>
       <p class="text-gray-300 leading-relaxed">
         Low Floor invero was introduced in the early 2000s with a different design that involve a single plug door
         on the rear and the rear window. It was rare because a few transit agencies used them, like the Community
@@ -262,12 +301,35 @@
         40-foot lengths.
       </p>
 
+      <h4 class="text-xl font-medium text-gray-200">Active</h4>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>Westchester Bee-Line</li>
+      </ul>
+
+      <h4 class="text-xl font-medium text-gray-200">Former</h4>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>Sonoma County Transit (CNG)</li>
+        <li>Fresno Area Express</li>
+        <li>Monterey-Salinas Transit (CNG)</li>
+        <li>Foothill Transit</li>
+        <li>Sacramento Regional Transit (CNG)</li>
+        <li>Everett Transit</li>
+      </ul>
+
       <h3 class="text-2xl font-semibold text-indigo-400">VI</h3>
       <p class="text-gray-300 leading-relaxed">
         An entirely low floor bus made between about 1996 and 2002, which has one, two, or three doors placed with
         the rear door placed on the middle door or on the very back. It was offered as a 40-foot model only with
         diesel, hybrid, or CNG variants. Many agencies struggle with parts and retire these buses early.
       </p>
+
+      <h4 class="text-xl font-medium text-gray-200">Transit Agencies using Orion VI</h4>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>OC Transpo</li>
+        <li>New York City MTA (HEV)</li>
+        <li>San Francisco Municipal Railway (HEV)</li>
+        <li>Los Angeles Metro (in service until 2020)</li>
+      </ul>
 
       <h3 class="text-2xl font-semibold text-indigo-400">VII</h3>
       <p class="text-gray-300 leading-relaxed">
@@ -284,7 +346,9 @@
       <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
         <li>San Francisco Municipal Railway (2007 07.501 and 07.503 HEV)</li>
         <li>UniTrans (07.501 CNG)</li>
-        <li>Sacramento Regional Transit (07.501 CNG)</li>
+        <li>Sacramento Regional Transit (2006 07.501 CNG)</li>
+        <li>Merced County Transit (07.501, 07.502 CNG)</li>
+        <li>Visalia Transit (secondhand from Merced and original 07.501 and 07.502)</li>
       </ul>
 
       <h4 class="text-xl font-medium text-gray-200">Next Generation</h4>
@@ -294,6 +358,22 @@
         shut down, and merged buses with New Flyer.
       </p>
 
+      <h4 class="text-xl font-medium text-gray-200">Active</h4>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>Yolotrans (2008 07.501 CNG)</li>
+        <li>Sacramento Regional Transit (2008 07.501 CNG)</li>
+        <li>Visalia Transit (2008-09 07.501 and 07.502 CNG)</li>
+        <li>Thousand Oaks Transit (2008 07.502 CNG)</li>
+        <li>Sonoma County Transit (2012 07.501 CNG)</li>
+      </ul>
+
+      <h4 class="text-xl font-medium text-gray-200">Former</h4>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>San Francisco Municipal Railway (2007 07.501 HEV demo converted into fuel cell)</li>
+        <li>Union City Transit (2008 07.502 CNG)</li>
+        <li>Turlock Transit (transferred Merced The Bus 07.502 CNG)</li>
+      </ul>
+
       <h2 class="text-3xl font-bold text-white pt-4">Phoenix Transportation</h2>
       <p class="text-gray-300 leading-relaxed">
         Proterra made its first electric buses in 2010, called the EcoRide before rebranding it and refreshing as
@@ -301,6 +381,23 @@
         introduced in 2020. It was declared bankrupt in 2023 before it was acquired by Phoenix Transportation in
         2024, making its first buses for the UC Irvine bus system and Roseville in 2025.
       </p>
+
+      <h4 class="text-xl font-medium text-gray-200">Active</h4>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>Stanislaus Regional Transportation Authority</li>
+        <li>Stockton RTD</li>
+      </ul>
+
+      <h4 class="text-xl font-medium text-gray-200">Former</h4>
+      <ul class="list-disc list-inside space-y-1 text-gray-300 pl-2">
+        <li>Sacramento Regional Transit</li>
+        <li>Yolobus</li>
+        <li>Santa Rosa CityBus</li>
+        <li>Foothill Transit</li>
+        <li>Napa Valley Transportation Authority</li>
+        <li>SamTrans</li>
+        <li>Santa Clara VYA</li>
+      </ul>
 
       <h2 class="text-3xl font-bold text-white pt-4">Solaris</h2>
       <p class="text-gray-300 leading-relaxed">

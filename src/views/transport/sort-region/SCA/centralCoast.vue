@@ -183,8 +183,8 @@
         <details>
           <summary class="highlighted-cr">Critically endangered</summary>
           Santa Cruz County:
-          <span class="Splatoon2">2200 series 35' (2003) (4/15): 2210, 2212, 2215, 2223</span> <s>2220</s><br>
-          <span class="Splatoon2">ex-OCTA units (2007-08) (2/13): 5541, 5544,</span> <s>5530-5531, 5566</s><br>
+          <span class="Splatoon2">2200 series 35' (2003) (3/15): 2210, 2212, 2223</span> <s>2215</s><br>
+          <span class="Splatoon2">ex-OCTA units (2007-08) (1/13): 5544,</span> <s>5541, 5566</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -196,10 +196,8 @@
         <details>
           <summary class="highlighted-vl">Vulnerable</summary>
           Santa Cruz County:
-          <span class="Splatoon2">2800 series (2008) (7/13): 2803, 2805, 2807-2808, 2811-2813,</span>
-          <s>2801, 2806, 2809</s><br>
-          <span class="Splatoon2">ex-MTS units (2013) (9/10): 11012, 11016, 11018-11019, 11022-11023, 11025,
-            11027-11028</span> <s></s><br>
+          <span class="Splatoon2">2800 series (2008) (8/13): 2801, 2803, 2805, 2807-2808, 2811-2813,</span> <s>2809</s><br>
+          <span class="Splatoon2">ex-MTS units (2013) (6/10): 11012, 11016, 11019, 11022, 11027-11028</span> <s>11018, 11023, 11025</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -210,7 +208,7 @@
       <div class="accordion-redlist">
         <details>
           <summary class="highlighted-lc">Least concern</summary>
-          <span class="Splatoon2">1000 series (2010) (4/5): 1001-1002, 1004-1005,</span> <s>1003</s><br>
+          <span class="Splatoon2">1000 series (2010) (2/5): 1001-1002,</span> <s>1003-1005</s><br>
         </details>
       </div>
       <div class="accordion-redlist">
@@ -222,7 +220,7 @@
         <details>
           <summary>Electric buses</summary>
           Santa Cruz County:
-          <span class="Splatoon2">2024 hydrogen buses (31/44): 0124-2624, 3024, 3224-3324, 3624, 3924, 4324</span><br>
+          <span class="Splatoon2">2024 hydrogen buses (34/44): 0124-2724, 2924-3024, 3224-3324, 3624, 3924, 4324</span><br>
           <span class="Splatoon2">2025 hydrogen buses (9/9)</span><br>
         </details>
       </div>
